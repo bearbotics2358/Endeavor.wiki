@@ -1,5 +1,5 @@
 ### Last Updated: 1/29/18
-### Author: Jessie Houghton
+### Author: Alexis Renderos
 ## public methods:
 * `CollectorArm(int pivotArmPort); // Constructor`
 * `virtual ~CollectorArm() = default; // Destructor`
