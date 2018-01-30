@@ -4,12 +4,12 @@
 ## public methods:
 * `UltrasonicSerial(); // Constructor`
 * `virtual ~UltrasonicSerial() = default; // Destructor`
-* `void Init(); // Sets all ultrasonics and the readBuffer array to zero`
-* `void Update(); // Updates the readBuffer array with ultrasonic values`
-* `int GetUltraOne(); // returns ultraOne.`
-* `int GetUltraTwo(); // returns ultraTwo.`
-* `int GetUltraThree(); // returns ultraThree.`
-* `int GetUltraFour(); // returns ultraFour.`
+* `void Init(); // Does some black magic to start up the serial port + initialize stuff.`
+* `void Update(); // Updates the readBuffer array with ultrasonic values, should be called in robot periodic.`
+* `int GetUltraOne(); // returns ultraOne distance.`
+* `int GetUltraTwo(); // returns ultraTwo distance.`
+* `int GetUltraThree(); // returns ultraThree distance.`
+* `int GetUltraFour(); // returns ultraFour distance.`
 
 ## private methods + data:
 * `#define BAUD_RATE_SOUL 38400`
