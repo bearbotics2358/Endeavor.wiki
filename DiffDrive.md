@@ -1,5 +1,3 @@
-/* DiffDrive doc goes here */
-
 ### Last Updated: 2/2/2018
 ### Author: Alexis Renderos
 
