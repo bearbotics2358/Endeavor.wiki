@@ -1,4 +1,4 @@
-### Last Updated: 1/29/18
+### Last Updated: 2/4/18
 ### Author: Alexis Renderos
 ## public methods:
 * `CollectorArm(int pivotArmPort); // Constructor`
