@@ -4,10 +4,10 @@
 * `CollectorArm(int pivotArmPort); // Constructor`
 * `virtual ~CollectorArm() = default; // Destructor`
 * `void Init(); // Sets the collector arm to zero.`
-* `void Update(float angle); // Sets the collector arm to specified value.`
-* `void UpdateRollers(float velo); // Calls a_Collector.Update(velo) which sets collector to specified velocity.`
-* `void RollerPos(int state); // Sets the collector arm to a predetermined game configuration (rest, middle, up, nothing?).`
-* `float GetAngle(); // Returns zero. Should probably do more?`
+* `void Update(float angle); // Moves the arm up or down based on speed.`
+* `void UpdateRollers(float velo); // Sets roller speed.`
+* `void RollerPos(int state); // Sets the collector arm solenoids to activate one of three configs.`
+* `float GetAngle(); // Nothing for the time being. Will return an actual angle. In degrees.`
 * `void Disable(); // Sets the collector arm to zero (again).`
 ## private methods + data:
 * `// no private methods.`
