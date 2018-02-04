@@ -17,4 +17,4 @@
 * `WPI_TalonSRX a_pivotMotor;`
 * `DoubleSolenoid a_ArmSolenoidOne;`
 * `DoubleSolenoid a_ArmSolenoidTwo;`
-* `Collector a_Collector;`
+* `Collector a_Collector; // IMPORTANT NOTE: CollectorArm creates a Collector object. Do not try to create a separate collector object in the code, use the CollectorArm methods to control it. (unless we end up having two collectors on the robot, in which case, do whatever you want)`
