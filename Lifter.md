@@ -1,1 +1,1 @@
-lifter is so simple right now, lol
+rip lifterino
