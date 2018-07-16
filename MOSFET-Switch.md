@@ -70,3 +70,4 @@ The Red LED indicates that the switch is operating and power is being delivered 
 
 Diode D2 protects the MOSFET voltage rise at the output when the switch is opened.  In simple terms, the motor is an inductive load, and an inductor doesn't like an abrupt change in the current flowing thru it.  In this case, the voltage on the lead of the motor connected to the Drain of the MOSFET will rise.  Diode D2 allows this current to flow thru the motor, preventing the voltage at the Drain from rising much above the voltage of BAT1.
 
+More detailed information on MOSFET switches can be seen here: https://www.electronics-tutorials.ws/transistor/tran_7.html
