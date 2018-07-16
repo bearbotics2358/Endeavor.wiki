@@ -20,3 +20,7 @@ As a first step, lets look at a relay.
 
 ![Switch](/bearbotics2358/Endeavor/wiki/images/MOSFET/Relay_schem.png)
 
+The new component in the diagram is a Relay.  A relay is a controllable switch - it consists of a magnetic coil and a set of contacts.  By running current thru the coil, a magnetic field is created which causes the output switch to close.
+
+In this case, by closing switch S1 current flows from Bat2 thru the relay coil, energizes it and causing the relay's output contacts to close.  This completes the circuit of the Motor and Bat1.
+
