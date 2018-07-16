@@ -35,4 +35,10 @@ A MOSFET Switch acts very much like a relay.  Here is a simplified diagram:
 
 ![Switch](/bearbotics2358/Endeavor/wiki/images/MOSFET/MOSFET_simple_2_schem.png)
 
+A MOSFET acts much like a relay.  If the voltage from the Gate to the Source is low, the Drain and Source act like an open switch.
+
+If the voltage from the Gate to the Source is high, the Drain and Source act like a closed switch.
+
+![MOSFET Switch](https://www.electronics-tutorials.ws/transistor/tran57.gif)
+
 
