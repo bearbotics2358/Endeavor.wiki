@@ -33,6 +33,6 @@ One such device is a MOSFET.
 ### MOSFET Switch
 A MOSFET Switch acts very much like a relay.  Here is a simplified diagram:
 
-![Switch](/bearbotics2358/Endeavor/wiki/images/MOSFET/MOSFET_simple_schem.png)
+![Switch](/bearbotics2358/Endeavor/wiki/images/MOSFET/MOSFET_2_simple_schem.png)
 
 
