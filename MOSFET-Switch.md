@@ -44,3 +44,28 @@ If the voltage from the Gate to the Source is high, the Drain and Source act lik
 
 ![MOSFET Switch Closed](/bearbotics2358/Endeavor/wiki/images/MOSFET/tran58.gif)
 
+Again, in our case this closes the circuit from BAT1 to the Motor.
+![Switch](/bearbotics2358/Endeavor/wiki/images/MOSFET/MOSFET_simple_2_schem.png)
+
+<br>
+What are the other parts for?
+
+R2 ensures that the MOSFET turns off.
+
+R1 limits the input current to the Gate, protecting the MOSFET.
+<br>
+
+### MOSFET Complete Circuit
+Here is the complete circuit that is being used:
+![Switch](/bearbotics2358/Endeavor/wiki/images/MOSFET/MOSFET_2_schem.png)
+
+So what are all of the other parts for?
+
+The Blue LED gives an indication of the input, lighting when the Roborio is turning on the switch.
+
+Diode D1 protects the Gate from any negative voltage.
+
+The Red LED indicates that the switch is operating and power is being delivered to the Motor.
+
+Diode D2 protects the MOSFET voltage rise at the output when the switch is opened.  In simple terms, the motor is an inductive load, and an inductor doesn't like an abrupt change in the current flowing thru it.  In this case, the voltage on the lead of the motor connected to the Drain of the MOSFET will rise.  Diode D2 allows this current to flow thru the motor, preventing the voltage at the Drain from rising much above the voltage of BAT1.
+
