@@ -14,7 +14,7 @@ If the switch is closed, the circuit is complete, and current can flow from the 
 
 
 
-The desire is to control the motor from a the software on the controller.  Thus, what is needed is a controllable switch.  Or in other words, a switch that can be turned on and off by another circuit.
+The desire is to control the motor from the software on the controller.  Thus, what is needed is a controllable switch.  Or in other words, a switch that can be turned on and off by another circuit.
 
 As a first step, lets look at a relay.
 ### Relay
@@ -31,7 +31,7 @@ But even a relay draws too much current to use directly with the Roborio.  And b
 One such device is a MOSFET.
 
 ### MOSFET Switch
-A MOSFET Switch acts very much like a relay.  Here is a simplified diagram:
+A MOSFET Switch acts very much like a relay.  Here is a simplified diagram of the circuit:
 
 ![Switch](/bearbotics2358/Endeavor/wiki/images/MOSFET/MOSFET_simple_2_schem.png)
 
@@ -45,6 +45,7 @@ If the voltage from the Gate to the Source is high, the Drain and Source act lik
 ![MOSFET Switch Closed](/bearbotics2358/Endeavor/wiki/images/MOSFET/tran58.gif)
 
 Again, in our case this closes the circuit from BAT1 to the Motor.
+
 ![Switch](/bearbotics2358/Endeavor/wiki/images/MOSFET/MOSFET_simple_2_schem.png)
 
 <br>
